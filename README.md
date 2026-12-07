@@ -22,8 +22,6 @@
 - 🤖 Interested in Artificial Intelligence, Generative AI, and Machine Learning.
 - 📊 Passionate about Data Analytics and Business Intelligence.
 - 💡 Experienced in AI-assisted test automation using LLMs and NLP.
-- 🛠️ Enjoy building practical applications and exploring emerging technologies.
-- 🌱 Always learning, experimenting, and creating.
 
 ---
 
@@ -110,16 +108,6 @@
 - Performance Evaluation with Machine Learning – Vodafone Idea Foundation
 - Accenture Data Analytics Job Simulation – Forage
 - Deloitte Data Analytics Job Simulation – Forage
-
----
-
-## 🌱 Currently Exploring
-
-- Generative AI and LLM Applications
-- Advanced SQL and Python
-- Machine Learning and Deep Learning
-- AI-powered Automation
-- Data Visualization and Business Intelligence
 
 ---
 
