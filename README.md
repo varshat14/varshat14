@@ -1,9 +1,5 @@
 <!-- ================= HEADER / BANNER ================= -->
 
-<p align="center">
-  <img src="./GithubBanner.jpg" width="100%" alt="Varsha's GitHub Profile Banner"/>
-</p>
-
 <h1 align="center">Hey there! I'm Varsha 👋</h1>
 
 <h3 align="center">
